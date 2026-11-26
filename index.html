@@ -1,0 +1,2050 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yudha Prananda | Mahasiswa Sistem Informasi</title>
+  <meta name="description" content="Portfolio Yudha Prananda, Mahasiswa Sistem Informasi Universitas Tanjungpura.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --navy: #1B2B44;
+      --blue: #3F7FC1;
+      --sky: #8DBBE8;
+      --bg: #EEF3F8;
+      --amber: #EBBE5C;
+      --orange: #E39358;
+      --teal: #6CC1B5;
+      --indigo: #8F94DB;
+      --mute: #4A607D
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--navy);
+      line-height: 1.65;
+      overflow-x: hidden
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    img {
+      max-width: 100%;
+      display: block
+    }
+
+    svg.i {
+      width: 1em;
+      height: 1em;
+      display: block
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 20px;
+      position: relative;
+      z-index: 2
+    }
+
+    section {
+      padding: 96px 0;
+      position: relative;
+      overflow: hidden
+    }
+
+    h2 {
+      font-size: clamp(1.8rem, 4.2vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.15
+    }
+
+    .head {
+      text-align: center;
+      max-width: 660px;
+      margin: 0 auto 54px
+    }
+
+    .head p {
+      color: var(--mute);
+      margin-top: 12px
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: .76rem;
+      font-weight: 800;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      padding: 6px 16px;
+      border: 2.5px solid var(--navy);
+      border-radius: 99px;
+      box-shadow: 3px 3px 0 var(--navy);
+      margin-bottom: 16px;
+      background: #fff;
+      transform: rotate(-2deg)
+    }
+
+    .tag.y {
+      background: var(--amber)
+    }
+
+    .tag.i {
+      background: var(--indigo)
+    }
+
+    .tag.m {
+      background: var(--teal)
+    }
+
+    .tag.o {
+      background: var(--orange)
+    }
+
+    .tag.b {
+      background: var(--sky)
+    }
+
+    .neo {
+      border: 2.5px solid var(--navy);
+      border-radius: 24px;
+      box-shadow: 6px 6px 0 var(--navy);
+      transition: transform .25s, box-shadow .25s
+    }
+
+    .neo:hover {
+      transform: translate(-3px, -3px);
+      box-shadow: 9px 9px 0 var(--navy)
+    }
+
+    .c1 {
+      background: #D6E5F5
+    }
+
+    .c2 {
+      background: #F3E4BD
+    }
+
+    .c3 {
+      background: #CBE7E1
+    }
+
+    .c4 {
+      background: #DADCF2
+    }
+
+    .c5 {
+      background: #F1D9C3
+    }
+
+    .c6 {
+      background: #E4ECF4
+    }
+
+    .w {
+      background: #fff
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 26px;
+      border: 2.5px solid var(--navy);
+      border-radius: 99px;
+      font-weight: 800;
+      font-size: .95rem;
+      font-family: inherit;
+      box-shadow: 4px 4px 0 var(--navy);
+      cursor: pointer;
+      transition: .2s;
+      color: var(--navy)
+    }
+
+    .btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--navy)
+    }
+
+    .btn.a {
+      background: var(--amber)
+    }
+
+    .btn.b {
+      background: #fff
+    }
+
+    /* DEKORASI */
+    .sh {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1
+    }
+
+    .bob {
+      animation: bob 6s ease-in-out infinite
+    }
+
+    .spin {
+      animation: spin 40s linear infinite
+    }
+
+    .tw {
+      animation: tw 3s ease-in-out infinite
+    }
+
+    @keyframes bob {
+      50% {
+        transform: translateY(-12px)
+      }
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    @keyframes tw {
+      50% {
+        transform: scale(.65) rotate(18deg);
+        opacity: .65
+      }
+    }
+
+    .drift {
+      animation: drift 90s linear infinite;
+      left: 0
+    }
+
+    @keyframes drift {
+      from {
+        transform: translateX(-300px)
+      }
+
+      to {
+        transform: translateX(calc(100vw + 300px))
+      }
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 14px;
+      left: 0;
+      right: 0;
+      z-index: 60;
+      padding: 0 16px
+    }
+
+    .nav {
+      max-width: 1080px;
+      margin: auto;
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      border-radius: 99px;
+      box-shadow: 4px 4px 0 var(--navy);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 10px 8px 22px
+    }
+
+    .logo {
+      font-weight: 800;
+      font-size: 1.35rem;
+      display: flex;
+      align-items: center;
+      gap: 5px
+    }
+
+    .logo i {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--amber);
+      border: 2px solid var(--navy)
+    }
+
+    nav ul {
+      display: flex;
+      gap: 4px;
+      list-style: none;
+      font-weight: 700;
+      font-size: .88rem
+    }
+
+    nav a {
+      padding: 8px 14px;
+      border-radius: 99px;
+      display: block;
+      transition: .2s
+    }
+
+    nav li:nth-child(1) a:hover {
+      background: var(--amber)
+    }
+
+    nav li:nth-child(2) a:hover {
+      background: var(--teal)
+    }
+
+    nav li:nth-child(3) a:hover {
+      background: var(--orange)
+    }
+
+    nav li:nth-child(4) a:hover {
+      background: var(--indigo)
+    }
+
+    nav li:nth-child(5) a:hover {
+      background: var(--sky)
+    }
+
+    nav li:nth-child(6) a:hover {
+      background: var(--amber)
+    }
+
+    #burger {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 2.5px solid var(--navy);
+      background: var(--amber);
+      font-size: 1.2rem;
+      cursor: pointer
+    }
+
+    /* HERO */
+    .hero {
+      padding: 150px 0 190px;
+      background: linear-gradient(180deg, #5A93CC 0%, #8DB8E0 45%, #C9DBEC 80%, var(--bg) 100%)
+    }
+
+    .hg {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 56px;
+      align-items: center
+    }
+
+    .hero h1 {
+      font-size: clamp(2.6rem, 7vw, 4.6rem);
+      font-weight: 800;
+      line-height: 1.02;
+      margin: 6px 0 10px;
+      letter-spacing: -.02em
+    }
+
+    .hl {
+      background: linear-gradient(transparent 58%, var(--amber) 58%);
+      padding: 0 6px;
+      margin-left: -6px
+    }
+
+    .hero h3 {
+      font-size: 1.3rem;
+      font-weight: 700
+    }
+
+    .hero q {
+      display: block;
+      margin: 18px 0;
+      padding: 12px 18px;
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      border-radius: 18px;
+      box-shadow: 4px 4px 0 var(--navy);
+      font-weight: 600;
+      font-style: italic;
+      quotes: none;
+      max-width: 520px
+    }
+
+    .hero p {
+      max-width: 540px;
+      margin-bottom: 28px;
+      font-weight: 500
+    }
+
+    .btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .pol-wrap {
+      position: relative;
+      max-width: 380px;
+      margin: auto
+    }
+
+    .pol {
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      border-radius: 18px;
+      box-shadow: 8px 8px 0 var(--navy);
+      padding: 12px 12px 52px;
+      transform: rotate(3deg);
+      position: relative
+    }
+
+    .pol img {
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      object-position: 50% 25%;
+      width: 100%;
+      border: 2.5px solid var(--navy);
+      border-radius: 10px;
+      background: #E4ECF4
+    }
+
+    .pol::after {
+      content: "Yudha • SI UNTAN ✦";
+      position: absolute;
+      bottom: 14px;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-weight: 800;
+      font-size: .9rem
+    }
+
+    .tape {
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      width: 100px;
+      height: 32px;
+      margin-left: -50px;
+      background: var(--amber);
+      border: 2px solid var(--navy);
+      opacity: .92;
+      transform: rotate(-4deg);
+      z-index: 3
+    }
+
+    .chip {
+      position: absolute;
+      z-index: 4;
+      padding: 8px 16px;
+      font-weight: 800;
+      font-size: .8rem;
+      border: 2.5px solid var(--navy);
+      border-radius: 99px;
+      box-shadow: 3px 3px 0 var(--navy);
+      animation: bob 6s ease-in-out infinite;
+      white-space: nowrap
+    }
+
+    .chip.a {
+      top: 8%;
+      left: -34px;
+      background: var(--teal)
+    }
+
+    .chip.b {
+      bottom: 18%;
+      right: -30px;
+      background: var(--indigo);
+      animation-delay: -2.5s
+    }
+
+    .wave {
+      position: absolute;
+      left: 0;
+      width: 100%;
+      display: block;
+      z-index: 1
+    }
+
+    /* PITA BERJALAN */
+    .mq {
+      background: var(--navy);
+      color: #fff;
+      overflow: hidden;
+      padding: 14px 0;
+      transform: rotate(-1.2deg);
+      margin: -30px -20px 0;
+      position: relative;
+      z-index: 5
+    }
+
+    .mq div {
+      display: flex;
+      gap: 40px;
+      width: max-content;
+      animation: mq 30s linear infinite;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: .05em
+    }
+
+    .mq span:nth-child(4n+1) {
+      color: var(--amber)
+    }
+
+    .mq span:nth-child(4n+2) {
+      color: var(--teal)
+    }
+
+    .mq span:nth-child(4n+3) {
+      color: var(--sky)
+    }
+
+    .mq span:nth-child(4n) {
+      color: var(--orange)
+    }
+
+    @keyframes mq {
+      to {
+        transform: translateX(-50%)
+      }
+    }
+
+    /* STATISTIK */
+    .stats {
+      padding: 70px 0 0;
+      overflow: visible
+    }
+
+    .sg {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px
+    }
+
+    .st {
+      padding: 20px;
+      text-align: center
+    }
+
+    .st b {
+      display: block;
+      font-size: 2.4rem;
+      font-weight: 800;
+      line-height: 1
+    }
+
+    .st span {
+      font-weight: 700;
+      font-size: .85rem
+    }
+
+    /* TENTANG */
+    .about {
+      background-image: radial-gradient(#C3D3E4 1.6px, transparent 1.6px);
+      background-size: 26px 26px
+    }
+
+    .ag {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 34px;
+      align-items: start
+    }
+
+    .about .tx {
+      padding: 30px
+    }
+
+    .about p+p {
+      margin-top: 14px
+    }
+
+    .about p {
+      font-weight: 500;
+      color: #2F4666
+    }
+
+    .info {
+      padding: 22px;
+      display: grid;
+      gap: 10px
+    }
+
+    .info div {
+      background: #fff;
+      border: 2px solid var(--navy);
+      border-radius: 14px;
+      padding: 9px 14px
+    }
+
+    .info small {
+      display: block;
+      font-size: .68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--mute)
+    }
+
+    /* PENDIDIKAN */
+    .edu {
+      background: #F7F9FC
+    }
+
+    .tl {
+      max-width: 760px;
+      margin: auto;
+      position: relative;
+      padding-left: 44px
+    }
+
+    .tl::before {
+      content: "";
+      position: absolute;
+      left: 14px;
+      top: 0;
+      bottom: 0;
+      border-left: 3px dashed var(--navy)
+    }
+
+    .tl .neo {
+      padding: 20px 24px;
+      margin-bottom: 22px;
+      position: relative
+    }
+
+    .tl .neo::before {
+      content: "";
+      position: absolute;
+      left: -41px;
+      top: 24px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 3px solid var(--navy);
+      background: var(--dot, var(--amber))
+    }
+
+    .tl small {
+      font-weight: 800;
+      font-size: .76rem;
+      text-transform: uppercase;
+      letter-spacing: .06em
+    }
+
+    .tl h3 {
+      font-size: 1.2rem
+    }
+
+    .tl p {
+      font-size: .93rem;
+      font-weight: 500
+    }
+
+    /* KEAHLIAN */
+    .g3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px
+    }
+
+    .sk {
+      padding: 26px
+    }
+
+    .sk:nth-child(odd) {
+      transform: rotate(-1deg)
+    }
+
+    .sk:nth-child(even) {
+      transform: rotate(1deg)
+    }
+
+    .sk:hover {
+      transform: rotate(0) translate(-3px, -3px)
+    }
+
+    .ico {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      display: grid;
+      place-items: center;
+      font-size: 1.6rem;
+      box-shadow: 3px 3px 0 var(--navy);
+      margin-bottom: 14px
+    }
+
+    .sk h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px
+    }
+
+    .sk p {
+      font-size: .92rem;
+      font-weight: 500
+    }
+
+    /* MATERI */
+    .materi {
+      background: linear-gradient(180deg, #86AFD8, #AFC9E4 60%, #D3E1EF)
+    }
+
+    .tabs {
+      display: flex;
+      gap: 8px;
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      border-radius: 99px;
+      padding: 6px;
+      width: fit-content;
+      margin: 0 auto 40px;
+      box-shadow: 4px 4px 0 var(--navy);
+      position: relative;
+      z-index: 3
+    }
+
+    .tabs button {
+      border: 0;
+      background: none;
+      font-weight: 800;
+      font-size: .92rem;
+      font-family: inherit;
+      padding: 10px 28px;
+      border-radius: 99px;
+      cursor: pointer;
+      color: var(--navy);
+      transition: .2s
+    }
+
+    .tabs button.on {
+      background: var(--navy);
+      color: #fff
+    }
+
+    .pane {
+      display: none
+    }
+
+    .pane.on {
+      display: block;
+      animation: in .45s
+    }
+
+    @keyframes in {
+      from {
+        opacity: 0;
+        transform: translateY(12px)
+      }
+
+      to {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    .g2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px
+    }
+
+    .mat {
+      padding: 28px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .mat>* {
+      position: relative;
+      z-index: 1
+    }
+
+    .wm {
+      position: absolute !important;
+      right: 14px;
+      top: -10px;
+      font-size: 6.5rem;
+      font-weight: 800;
+      line-height: 1;
+      color: rgba(255, 255, 255, .6);
+      z-index: 0 !important
+    }
+
+    .mt {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px
+    }
+
+    .av {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2.5px solid var(--navy);
+      background: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      flex: none
+    }
+
+    .mt small {
+      display: block;
+      font-size: .7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .08em
+    }
+
+    .mt b {
+      font-size: .9rem
+    }
+
+    .mat h3 {
+      font-size: 1.4rem;
+      margin-bottom: 8px
+    }
+
+    .mat p {
+      font-size: .94rem;
+      font-weight: 500;
+      margin-bottom: 12px;
+      line-height: 1.65
+    }
+
+    .box {
+      margin-top: 16px;
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      border-radius: 16px;
+      padding: 16px 18px;
+      font-size: .9rem;
+      font-weight: 500;
+      line-height: 1.6
+    }
+
+    .box b {
+      display: block;
+      margin-bottom: 6px;
+      font-size: .95rem
+    }
+
+    .kj {
+      list-style: none;
+      margin-top: 12px;
+      display: grid;
+      gap: 10px;
+      counter-reset: k
+    }
+
+    .kj li {
+      counter-increment: k;
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      font-weight: 500;
+      font-size: .88rem;
+      line-height: 1.5;
+      border: 2px solid var(--navy);
+      border-radius: 12px;
+      padding: 8px 12px
+    }
+
+    .kj li::before {
+      content: counter(k);
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: #fff;
+      font-size: .75rem;
+      font-weight: 800;
+      display: grid;
+      place-items: center;
+      flex: none;
+      margin-top: 1px
+    }
+
+    .kj li:nth-child(1) {
+      background: #D6E5F5
+    }
+
+    .kj li:nth-child(2) {
+      background: #F3E4BD
+    }
+
+    .kj li:nth-child(3) {
+      background: #CBE7E1
+    }
+
+    .kj li:nth-child(4) {
+      background: #DADCF2
+    }
+
+    .kj li:nth-child(5) {
+      background: #F1D9C3
+    }
+
+    /* PORTOFOLIO */
+    .pf {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px
+    }
+
+    .po {
+      background: #fff;
+      padding: 12px 12px 18px;
+      cursor: pointer;
+      position: relative
+    }
+
+    .po:nth-child(1) {
+      transform: rotate(-2deg)
+    }
+
+    .po:nth-child(2) {
+      transform: rotate(1.5deg)
+    }
+
+    .po:nth-child(3) {
+      transform: rotate(-1deg)
+    }
+
+    .po:hover {
+      transform: rotate(0) translate(-3px, -3px)
+    }
+
+    .po .im {
+      overflow: hidden;
+      border: 2.5px solid var(--navy);
+      border-radius: 12px
+    }
+
+    .po img {
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      width: 100%;
+      background: #E4ECF4;
+      transition: transform .5s
+    }
+
+    .po:hover img {
+      transform: scale(1.07)
+    }
+
+    .po .tp {
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      width: 70px;
+      height: 24px;
+      margin-left: -35px;
+      border: 2px solid var(--navy);
+      transform: rotate(3deg);
+      z-index: 2
+    }
+
+    .po .bd {
+      padding: 14px 6px 0
+    }
+
+    .po small {
+      font-size: .7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      padding: 3px 10px;
+      border: 2px solid var(--navy);
+      border-radius: 99px;
+      display: inline-block
+    }
+
+    .po h3 {
+      font-size: 1.05rem;
+      margin: 10px 0 4px;
+      line-height: 1.3
+    }
+
+    .po p {
+      font-size: .88rem;
+      font-weight: 500;
+      color: var(--mute)
+    }
+
+    #modal {
+      position: fixed;
+      inset: 0;
+      background: rgba(27, 43, 68, .7);
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px
+    }
+
+    #modal.on {
+      display: flex
+    }
+
+    #modal .box2 {
+      background: #fff;
+      border: 3px solid var(--navy);
+      border-radius: 24px;
+      box-shadow: 8px 8px 0 var(--amber);
+      max-width: 660px;
+      width: 100%;
+      max-height: 90vh;
+      overflow: auto;
+      position: relative
+    }
+
+    #modal img {
+      width: 100%;
+      max-height: 55vh;
+      object-fit: contain;
+      background: #E4ECF4;
+      border-bottom: 3px solid var(--navy)
+    }
+
+    #modal .t {
+      padding: 20px 26px
+    }
+
+    #modal p {
+      font-weight: 500;
+      color: var(--mute);
+      font-size: .95rem
+    }
+
+    #mx {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 2.5px solid var(--navy);
+      background: var(--amber);
+      font-weight: 800;
+      cursor: pointer
+    }
+
+    /* KONTAK */
+    .contact {
+      background: linear-gradient(180deg, #B8CFE6, #8DB2D8);
+      text-align: center;
+      padding-top: 130px
+    }
+
+    .cc {
+      padding: 28px 20px;
+      display: block
+    }
+
+    .brand {
+      width: 64px;
+      height: 64px;
+      border-radius: 20px;
+      border: 2.5px solid var(--navy);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 14px;
+      font-size: 2rem;
+      color: #fff;
+      box-shadow: 3px 3px 0 var(--navy);
+      transition: transform .3s
+    }
+
+    .cc:hover .brand {
+      transform: rotate(-8deg) scale(1.08)
+    }
+
+    .ig {
+      background: linear-gradient(45deg, #FEDA75, #FA7E1E 25%, #D62976 50%, #962FBF 75%, #4F5BD5)
+    }
+
+    .gh {
+      background: #24292F
+    }
+
+    .ml {
+      background: var(--blue)
+    }
+
+    .cc small {
+      display: block;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase
+    }
+
+    .cc b {
+      word-break: break-all
+    }
+
+    .cta {
+      margin-top: 34px;
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--navy);
+      color: #CFE0F3;
+      padding: 38px 0;
+      font-size: .86rem
+    }
+
+    footer .wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .soc {
+      display: flex;
+      gap: 10px
+    }
+
+    .soc a {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      border: 2px solid #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
+      color: #fff;
+      transition: .25s
+    }
+
+    .soc a:hover {
+      background: var(--amber);
+      color: var(--navy);
+      transform: translateY(-4px) rotate(-6deg)
+    }
+
+    #up {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2.5px solid var(--navy);
+      background: var(--amber);
+      box-shadow: 3px 3px 0 var(--navy);
+      font-weight: 800;
+      font-size: 1.1rem;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: .3s;
+      z-index: 50
+    }
+
+    #up.on {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    .rv {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: .7s
+    }
+
+    .rv.in {
+      opacity: 1;
+      transform: none
+    }
+
+    /* PEMUTAR MUSIK */
+    .mp {
+      position: fixed;
+      left: 20px;
+      bottom: 20px;
+      z-index: 55;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px
+    }
+
+    .mp-row {
+      display: flex;
+      align-items: center;
+      gap: 10px
+    }
+
+    .mp-btn {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 2.5px solid var(--navy);
+      box-shadow: 4px 4px 0 var(--navy);
+      cursor: pointer;
+      background: radial-gradient(circle, #EBBE5C 0 15%, #1B2B44 16% 38%, #35527C 39% 41%, #1B2B44 42% 60%, #35527C 61% 63%, #1B2B44 64%);
+      transition: transform .2s
+    }
+
+    .mp-btn:hover {
+      transform: translate(-2px, -2px);
+      box-shadow: 6px 6px 0 var(--navy)
+    }
+
+    .mp-btn.on {
+      animation: spin 4s linear infinite
+    }
+
+    .mp-lb {
+      background: var(--amber);
+      border: 2.5px solid var(--navy);
+      border-radius: 99px;
+      box-shadow: 3px 3px 0 var(--navy);
+      padding: 5px 14px;
+      font-weight: 800;
+      font-size: .78rem;
+      white-space: nowrap;
+      animation: bob 5s ease-in-out infinite
+    }
+
+    .mp-card {
+      display: none;
+      width: min(320px, calc(100vw - 40px));
+      background: #fff;
+      border: 2.5px solid var(--navy);
+      border-radius: 20px;
+      box-shadow: 6px 6px 0 var(--navy);
+      padding: 14px
+    }
+
+    .mp-card.open {
+      display: block;
+      animation: in .35s
+    }
+
+    .mp-card h4 {
+      font-size: .95rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 2px
+    }
+
+    .mp-card h4::before {
+      content: "♪";
+      display: grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--teal);
+      border: 2px solid var(--navy);
+      font-size: .8rem
+    }
+
+    .mp-card small {
+      display: block;
+      color: var(--mute);
+      font-weight: 600;
+      margin-bottom: 10px
+    }
+
+    .mp-card audio {
+      width: 100%
+    }
+
+    .mp-note {
+      font-size: .85rem;
+      font-weight: 500;
+      color: var(--mute)
+    }
+
+    /* RESPONSIF HP */
+    @media(max-width:900px) {
+
+      .hg,
+      .ag {
+        grid-template-columns: 1fr
+      }
+
+      .g3,
+      .pf {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .g2 {
+        grid-template-columns: 1fr
+      }
+
+      .sg {
+        grid-template-columns: 1fr 1fr
+      }
+
+      nav {
+        position: fixed;
+        top: 82px;
+        left: 16px;
+        right: 16px;
+        background: #fff;
+        border: 2.5px solid var(--navy);
+        border-radius: 20px;
+        box-shadow: 4px 4px 0 var(--navy);
+        display: none;
+        padding: 10px
+      }
+
+      nav.on {
+        display: block
+      }
+
+      nav ul {
+        flex-direction: column
+      }
+
+      #burger {
+        display: block
+      }
+
+      .pol-wrap {
+        max-width: 300px;
+        order: -1
+      }
+
+      .chip.a {
+        left: -10px
+      }
+
+      .chip.b {
+        right: -10px
+      }
+    }
+
+    @media(max-width:580px) {
+
+      .g3,
+      .pf {
+        grid-template-columns: 1fr
+      }
+
+      section {
+        padding: 72px 0
+      }
+
+      .tabs button {
+        padding: 9px 16px;
+        font-size: .82rem
+      }
+
+      .hero {
+        padding-top: 130px
+      }
+
+      .mp-lb {
+        display: none
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      .bob,
+      .spin,
+      .tw,
+      .drift,
+      .chip,
+      .mq div,
+      .mp-lb {
+        animation: none
+      }
+
+      .rv {
+        opacity: 1;
+        transform: none
+      }
+
+      * {
+        scroll-behavior: auto !important
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Kumpulan ikon & bentuk (jangan dihapus) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="cloud" viewBox="0 0 200 110">
+      <g fill="#1B2B44" stroke="#1B2B44" stroke-width="7">
+        <rect x="10" y="56" width="180" height="40" rx="20" />
+        <circle cx="70" cy="52" r="30" />
+        <circle cx="115" cy="40" r="36" />
+        <circle cx="155" cy="60" r="24" />
+      </g>
+      <g fill="#F4F8FC">
+        <rect x="10" y="56" width="180" height="40" rx="20" />
+        <circle cx="70" cy="52" r="30" />
+        <circle cx="115" cy="40" r="36" />
+        <circle cx="155" cy="60" r="24" />
+      </g>
+    </symbol>
+    <symbol id="cloudp" viewBox="0 0 200 110">
+      <g fill="currentColor">
+        <rect x="10" y="56" width="180" height="40" rx="20" />
+        <circle cx="70" cy="52" r="30" />
+        <circle cx="115" cy="40" r="36" />
+        <circle cx="155" cy="60" r="24" />
+      </g>
+    </symbol>
+    <symbol id="star" viewBox="0 0 24 24">
+      <path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.3 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="currentColor"
+        stroke="#1B2B44" stroke-width="1.5" stroke-linejoin="round" />
+    </symbol>
+    <symbol id="sun" viewBox="0 0 100 100">
+      <g stroke="#1B2B44" stroke-width="3" stroke-linecap="round">
+        <path d="M50 4v14M50 82v14M4 50h14M82 50h14M17 17l10 10M73 73l10 10M83 17L73 27M27 73L17 83" />
+      </g>
+      <circle cx="50" cy="50" r="24" fill="#EBBE5C" stroke="#1B2B44" stroke-width="3" />
+      <circle cx="42" cy="46" r="3" fill="#1B2B44" />
+      <circle cx="58" cy="46" r="3" fill="#1B2B44" />
+      <path d="M42 56q8 8 16 0" fill="none" stroke="#1B2B44" stroke-width="3" stroke-linecap="round" />
+    </symbol>
+    <symbol id="ig" viewBox="0 0 24 24">
+      <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2" />
+      <circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2" />
+      <circle cx="17.6" cy="6.4" r="1.3" fill="currentColor" />
+    </symbol>
+    <symbol id="gh" viewBox="0 0 24 24">
+      <path fill="currentColor"
+        d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+    </symbol>
+    <symbol id="ml" viewBox="0 0 24 24">
+      <rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="currentColor" stroke-width="2" />
+      <path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    </symbol>
+  </svg>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="nav">
+      <a href="#beranda" class="logo">YP<i></i></a>
+      <nav id="nv">
+        <ul>
+          <li><a href="#tentang">Tentang</a></li>
+          <li><a href="#pendidikan">Pendidikan</a></li>
+          <li><a href="#keahlian">Keahlian</a></li>
+          <li><a href="#materi">Materi</a></li>
+          <li><a href="#portofolio">Portofolio</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+      <button id="burger" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="beranda">
+      <svg class="sh drift" style="width:190px;top:18%;color:#F4F8FC;opacity:.9">
+        <use href="#cloudp" />
+      </svg>
+      <svg class="sh drift"
+        style="width:130px;top:62%;color:#F4F8FC;opacity:.7;animation-duration:115s;animation-delay:-50s">
+        <use href="#cloudp" />
+      </svg>
+      <svg class="sh bob" style="width:140px;top:24%;right:3%">
+        <use href="#cloud" />
+      </svg>
+      <svg class="sh spin" style="width:100px;top:110px;left:4%">
+        <use href="#sun" />
+      </svg>
+      <svg class="sh tw" style="width:32px;top:22%;left:46%;color:var(--amber)">
+        <use href="#star" />
+      </svg>
+      <svg class="sh tw" style="width:28px;bottom:28%;right:6%;color:var(--teal);animation-delay:-1.5s">
+        <use href="#star" />
+      </svg>
+      <div class="wrap hg">
+        <div>
+          <span class="tag y">👋 Hello, I'm Yudha</span>
+          <h1>YUDHA<br><span class="hl">PRANANDA</span></h1>
+          <h3>Mahasiswa Sistem Informasi</h3>
+          <q>"Menghubungkan Teknologi, Kreativitas, dan Peluang Bisnis."</q>
+          <p>Mahasiswa Sistem Informasi Universitas Tanjungpura yang tertarik pada teknologi informasi, pengembangan
+            web, desain UI/UX, dan hubungan antara teknologi dengan kebutuhan bisnis.</p>
+          <div class="btns"><a href="#portofolio" class="btn a">Jelajahi Portofolio ✦</a><a href="#kontak"
+              class="btn b">Hubungi Saya</a></div>
+        </div>
+        <div class="pol-wrap">
+          <div class="pol"><span class="tape"></span><img src="./assets/images/hero-yudha.jpg" alt="Yudha Prananda"
+              loading="eager"></div>
+          <span class="chip a">💻 Web & UI/UX</span><span class="chip b">🎬 Film Pelajar</span>
+        </div>
+      </div>
+      <svg class="wave" style="bottom:20px;height:110px;opacity:.5" viewBox="0 0 1440 110" preserveAspectRatio="none">
+        <path fill="#F4F8FC" d="M0 70c80-40 160-40 240-8s160 40 260 4 180-44 280-8 180 44 280 4 140-34 380 8V110H0z" />
+      </svg>
+      <svg class="wave" style="bottom:-1px;height:90px" viewBox="0 0 1440 90" preserveAspectRatio="none">
+        <path fill="#EEF3F8"
+          d="M0 50c70-30 140-30 220-6 80 26 150 22 240-8 90-30 160-26 250 2 90 28 160 24 250-6 90-30 160-26 280 6V90H0z" />
+      </svg>
+    </section>
+
+    <div class="mq">
+      <div>
+        <span>WEB DEVELOPMENT ✦</span><span>UI/UX DESIGN ✦</span><span>SISTEM INFORMASI ✦</span><span>FILM PELAJAR
+          ✦</span><span>FOTOGRAFI ✦</span><span>GAME ✦</span><span>MENULIS ✦</span>
+        <span>WEB DEVELOPMENT ✦</span><span>UI/UX DESIGN ✦</span><span>SISTEM INFORMASI ✦</span><span>FILM PELAJAR
+          ✦</span><span>FOTOGRAFI ✦</span><span>GAME ✦</span><span>MENULIS ✦</span>
+      </div>
+    </div>
+
+    <!-- STATISTIK -->
+    <section class="stats">
+      <div class="wrap sg">
+        <div class="neo st c1 rv"><b data-n="2">0</b><span>Penghargaan Film</span></div>
+        <div class="neo st c2 rv"><b data-n="2">0</b><span>Partisi Materi</span></div>
+        <div class="neo st c3 rv"><b data-n="4">0</b><span>Materi & Narasumber</span></div>
+        <div class="neo st c4 rv"><b data-n="6">0</b><span>Bidang Minat</span></div>
+      </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+      <svg class="sh bob" style="width:90px;top:60px;right:6%">
+        <use href="#cloud" />
+      </svg>
+      <div class="wrap ag">
+        <div class="rv">
+          <span class="tag b">Tentang Saya</span>
+          <h2 style="margin-bottom:20px">Mengenal Saya Lebih Dekat</h2>
+          <div class="neo tx w">
+            <p>Halo, saya <b>Yudha Prananda</b>, mahasiswa Sistem Informasi di Universitas Tanjungpura. Saya tertarik
+              pada bagaimana teknologi dapat membantu menyelesaikan masalah dan mendukung kebutuhan bisnis.</p>
+            <p>Saat ini saya sedang mengembangkan pemahaman dasar tentang pemrograman, pengembangan website, dan desain
+              UI/UX, serta ingin terus belajar dan mencoba hal baru.</p>
+            <p>Di luar akademik, saya menyukai bermain game dan menulis sebagai cara menikmati kreativitas dan
+              mengeksplorasi ide.</p>
+          </div>
+        </div>
+        <div class="neo info c6 rv">
+          <div><small>Nama</small><b>Yudha Prananda</b></div>
+          <div><small>Program Studi</small><b>Sistem Informasi</b></div>
+          <div><small>Universitas</small><b>Universitas Tanjungpura</b></div>
+          <div><small>Minat</small><b>IT, Web Development, UI/UX, Teknologi Bisnis</b></div>
+          <div><small>Hobi</small><b>Bermain Game dan Menulis 🎮✍️</b></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section class="edu" id="pendidikan">
+      <div class="wrap">
+        <div class="head rv"><span class="tag m">Pendidikan</span>
+          <h2>Perjalanan Pendidikan</h2>
+        </div>
+        <div class="tl">
+          <div class="neo c2 rv" style="--dot:var(--orange)"><small>Sekarang 🎓</small>
+            <h3>Universitas Tanjungpura</h3>
+            <p>Program Studi Sistem Informasi</p>
+          </div>
+          <div class="neo c3 rv" style="--dot:var(--amber)"><small>Singkawang, Kalimantan Barat</small>
+            <h3>SMA Negeri 3 Singkawang</h3>
+            <p>Aktif di kegiatan fotografi dan perfilman pelajar.</p>
+          </div>
+          <div class="neo c4 rv" style="--dot:var(--teal)"><small>Singkawang, Kalimantan Barat</small>
+            <h3>SMP Negeri 3 Singkawang</h3>
+            <p>Pendidikan menengah pertama.</p>
+          </div>
+          <div class="neo c1 rv" style="--dot:var(--indigo)"><small>Singkawang, Kalimantan Barat</small>
+            <h3>SD Negeri 23 Singkawang</h3>
+            <p>Pendidikan dasar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEAHLIAN -->
+    <section id="keahlian">
+      <svg class="sh spin" style="width:80px;top:50px;right:5%">
+        <use href="#sun" />
+      </svg>
+      <div class="wrap">
+        <div class="head rv"><span class="tag o">Keahlian & Minat</span>
+          <h2>Hal yang Sedang Saya Kembangkan</h2>
+          <p>Kemampuan tumbuh lewat rasa ingin tahu, latihan, dan kemauan untuk terus belajar.</p>
+        </div>
+        <div class="g3">
+          <div class="neo sk c1 rv">
+            <div class="ico">💻</div>
+            <h3>Programming Fundamentals</h3>
+            <p>Dasar logika program, percabangan, perulangan, dan fungsi. Ingin memperdalam lewat proyek.</p>
+          </div>
+          <div class="neo sk c3 rv">
+            <div class="ico">🌐</div>
+            <h3>Web Development</h3>
+            <p>Mempelajari HTML, CSS, dan JavaScript untuk membuat website.</p>
+          </div>
+          <div class="neo sk c4 rv">
+            <div class="ico">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>Tata letak, hierarki visual, konsistensi desain, dan pengalaman pengguna.</p>
+          </div>
+          <div class="neo sk c2 rv">
+            <div class="ico">📊</div>
+            <h3>Sistem Informasi & Bisnis</h3>
+            <p>Penggunaan sistem informasi dalam proses bisnis dan pengambilan keputusan.</p>
+          </div>
+          <div class="neo sk c5 rv">
+            <div class="ico">✍️</div>
+            <h3>Creative Thinking</h3>
+            <p>Mengeksplorasi ide dan menulis untuk menyampaikan gagasan.</p>
+          </div>
+          <div class="neo sk c6 rv">
+            <div class="ico">🌱</div>
+            <h3>Continuous Learning</h3>
+            <p>Termotivasi mempelajari teknologi baru lewat praktik.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERI -->
+    <section class="materi" id="materi">
+      <svg class="sh drift" style="width:200px;top:50px;color:#F4F8FC;opacity:.85;animation-duration:100s">
+        <use href="#cloudp" />
+      </svg>
+      <svg class="sh bob" style="width:120px;top:90px;right:4%">
+        <use href="#cloud" />
+      </svg>
+      <svg class="sh tw" style="width:30px;bottom:120px;left:6%;color:var(--amber)">
+        <use href="#star" />
+      </svg>
+      <div class="wrap">
+        <div class="head rv"><span class="tag i">Materi</span>
+          <h2>Materi Partisi 1 & Partisi 2</h2>
+          <p style="color:var(--navy);font-weight:500">Rangkuman materi beserta narasumber yang saya ikuti.</p>
+        </div>
+        <div class="tabs"><button class="on" data-t="p1">Partisi 1</button><button data-t="p2">Partisi 2</button></div>
+
+        <div class="pane on" id="p1">
+          <div class="g2">
+            <!-- PARTISI 1 - MATERI 1 -->
+            <article class="neo mat c1"><span class="wm">01</span>
+              <div class="mt">
+                <div class="av">NS</div>
+                <div><small>Materi 1 • Narasumber</small><b>Nabil Nur Fauzan & Syukri Mar'am, S.Kom</b></div>
+              </div>
+              <h3>Tentang HMSI</h3>
+              <p>Himpunan Mahasiswa Sistem Informasi (HMSI) merupakan organisasi kemahasiswaan yang dibentuk pada
+                tanggal 23 Juli 2016 sebagai wadah bagi mahasiswa Program Studi Sistem Informasi untuk berkomunikasi,
+                berorganisasi, serta mengembangkan potensi diri.</p>
+              <p>HMSI memiliki peran sebagai sarana yang komunikatif dan akomodatif dalam menghubungkan berbagai
+                kebutuhan mahasiswa, baik dalam bidang akademik maupun non-akademik. Melalui organisasi ini, mahasiswa
+                dapat memperoleh berbagai informasi dan kesempatan untuk mengembangkan kemampuan, salah satunya melalui
+                penyampaian informasi mengenai kegiatan perlombaan, seminar, serta kegiatan mahasiswa lainnya.</p>
+              <div class="box">
+                <b>🎯 Visi dan Misi HMSI</b>
+                <div style="font-weight:700;font-style:italic;margin-bottom:8px;color:var(--navy)">
+                  "Mewujudkan mahasiswa Sistem Informasi MIPA yang inovatif dan adaptif."
+                </div>
+                <p style="font-size:.88rem;color:var(--mute);margin-bottom:0">
+                  Visi tersebut menjadi landasan bagi HMSI dalam mendorong mahasiswa agar mampu mengembangkan
+                  kreativitas, menghasilkan ide-ide baru, serta menyesuaikan diri terhadap perkembangan teknologi dan
+                  lingkungan perkuliahan.
+                </p>
+              </div>
+            </article>
+
+            <!-- PARTISI 1 - MATERI 2 -->
+            <article class="neo mat c2"><span class="wm">02</span>
+              <div class="mt">
+                <div class="av">DG</div>
+                <div><small>Materi 2 • Narasumber</small><b>Devi Gusmita, S.Kom., M.Kom.</b></div>
+              </div>
+              <h3>Mengenal Sistem Informasi</h3>
+              <p>Sistem Informasi merupakan bidang ilmu yang menggabungkan tiga komponen utama, yaitu <b>teknologi,
+                  manajemen, dan bisnis</b>. Ketiga komponen tersebut saling berkaitan dalam mendukung pengelolaan
+                informasi dan membantu suatu organisasi atau perusahaan menjalankan proses bisnisnya dengan lebih
+                efektif.</p>
+              <p>Dalam perkuliahan maupun lingkungan profesional, mahasiswa Sistem Informasi tidak hanya dituntut untuk
+                memahami teknologi, tetapi juga perlu memiliki kemampuan berkomunikasi dan memahami kebutuhan dalam
+                suatu organisasi.</p>
+              <p>Selain memahami bidang keilmuan, etika dalam berkomunikasi juga menjadi hal penting yang perlu
+                diterapkan di lingkungan perkuliahan. Mahasiswa harus memperhatikan sopan santun ketika menyampaikan
+                pendapat, bertanya, maupun menghubungi dosen dan pihak lainnya.</p>
+              <div class="box">
+                <b>🤝 Etika Berkomunikasi di Lingkungan Perkuliahan</b>
+                <ol class="kj">
+                  <li>
+                    <div><b>Menjaga Kesopanan</b> Menggunakan bahasa yang baik dan sopan ketika menyampaikan pesan atau
+                      gagasan.</div>
+                  </li>
+                  <li>
+                    <div><b>Memperhatikan Waktu</b> Menghubungi dosen atau pihak terkait pada waktu yang sesuai dengan
+                      jam kerja.</div>
+                  </li>
+                  <li>
+                    <div><b>Menyampaikan Tujuan dengan Jelas</b> Menggunakan kalimat yang terstruktur agar maksud
+                      komunikasi mudah dipahami.</div>
+                  </li>
+                  <li>
+                    <div><b>Menghargai Lawan Bicara</b> Mendengarkan dan menghargai pendapat orang lain ketika
+                      berkomunikasi.</div>
+                  </li>
+                </ol>
+                <p style="font-size:.85rem;color:var(--mute);margin-top:10px;margin-bottom:0">
+                  Dengan menerapkan etika komunikasi yang baik, mahasiswa dapat membangun hubungan yang positif dan
+                  profesional di lingkungan akademik.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="pane" id="p2">
+          <div class="g2">
+            <!-- PARTISI 2 - MATERI 1 -->
+            <article class="neo mat c3"><span class="wm">01</span>
+              <div class="mt">
+                <div class="av">IW</div>
+                <div><small>Materi 1 • Narasumber</small><b>Irwansyah, S.Sos., CPSP</b></div>
+              </div>
+              <h3>Public Speaking</h3>
+              <p>Public Speaking merupakan kemampuan berbicara di depan khalayak umum dengan tujuan menyampaikan
+                informasi, memberikan pemahaman, serta memengaruhi pendengar melalui pesan yang disampaikan.</p>
+              <p>Kemampuan public speaking sangat penting untuk dimiliki oleh mahasiswa, terutama dalam kegiatan
+                presentasi, diskusi, organisasi, maupun kegiatan akademik lainnya. Seorang pembicara tidak hanya perlu
+                memahami materi yang disampaikan, tetapi juga harus mampu membangun komunikasi yang baik dengan audiens.
+              </p>
+              <div class="box">
+                <b>🎤 Aspek Penting dalam Public Speaking</b>
+                <ol class="kj">
+                  <li>
+                    <div><b>Penampilan</b> Menjaga penampilan agar terlihat rapi dan memberikan kesan yang baik kepada
+                      pendengar.</div>
+                  </li>
+                  <li>
+                    <div><b>Tata Bahasa</b> Menggunakan bahasa yang jelas, terstruktur, dan mudah dipahami agar pesan
+                      dapat tersampaikan dengan baik.</div>
+                  </li>
+                  <li>
+                    <div><b>Kontak Mata</b> Menjaga kontak mata dengan pendengar untuk membangun interaksi dan
+                      menunjukkan rasa percaya diri.</div>
+                  </li>
+                  <li>
+                    <div><b>Gesture atau Gerakan Tubuh</b> Menggunakan gerakan tubuh yang sesuai untuk membantu
+                      memperjelas penyampaian materi.</div>
+                  </li>
+                  <li>
+                    <div><b>Kepercayaan Diri</b> Berbicara dengan tenang dan tidak terburu-buru agar pendengar merasa
+                      nyaman dalam menerima informasi.</div>
+                  </li>
+                </ol>
+                <p style="font-size:.85rem;color:var(--mute);margin-top:10px;margin-bottom:0">
+                  Dengan menguasai kemampuan public speaking, mahasiswa diharapkan mampu menyampaikan gagasan dengan
+                  lebih percaya diri, membangun komunikasi yang efektif, serta meningkatkan kemampuan berbicara di depan
+                  umum.
+                </p>
+              </div>
+            </article>
+
+            <!-- PARTISI 2 - MATERI 2 -->
+            <article class="neo mat c4"><span class="wm">02</span>
+              <div class="mt">
+                <div class="av">FT</div>
+                <div><small>Materi 2 • Narasumber</small><b>Fitri Fazrika Sari, M.Psi., Psikolog</b></div>
+              </div>
+              <h3>Psikologi dan Pengenalan Diri</h3>
+              <p>Menjaga kesehatan psikologis merupakan hal yang penting bagi setiap mahasiswa, terutama ketika memasuki
+                masa transisi dari jenjang pendidikan SMA menuju dunia perkuliahan. Perubahan lingkungan, metode
+                pembelajaran, tanggung jawab, serta tuntutan akademik dapat menjadi tantangan tersendiri bagi mahasiswa
+                baru.</p>
+              <p>Berbeda dengan masa sekolah, kehidupan perkuliahan menuntut mahasiswa untuk lebih mandiri dalam
+                mengatur waktu, menyelesaikan tugas, membangun hubungan sosial, serta bertanggung jawab terhadap proses
+                pembelajarannya. Berbagai perubahan tersebut dapat menimbulkan tekanan atau stres apabila tidak dihadapi
+                dengan baik.</p>
+              <p>Oleh karena itu, mahasiswa perlu mengenali kondisi psikologis dan memahami dirinya sendiri. Salah satu
+                cara yang dapat dilakukan adalah melalui refleksi diri dengan menuliskan berbagai pengalaman, perjalanan
+                hidup, serta hal-hal yang berkaitan dengan perkembangan pribadi melalui <b>Kompas Jiwa</b>.</p>
+              <div class="box">
+                <b>🧭 Kompas Jiwa (5 Poin Utama Pengenalan Diri)</b>
+                <ol class="kj">
+                  <li>
+                    <div><b>Titik Balik</b> Mengidentifikasi pengalaman atau peristiwa penting yang pernah terjadi
+                      dalam kehidupan dan memberikan pengaruh terhadap perubahan diri.</div>
+                  </li>
+                  <li>
+                    <div><b>Modal Awal</b> Mengenali kemampuan, pengalaman, pengetahuan, serta hal-hal positif yang
+                      telah dimiliki sebagai bekal untuk menghadapi kehidupan perkuliahan.</div>
+                  </li>
+                  <li>
+                    <div><b>Celah Pertumbuhan</b> Memahami kekurangan, hambatan, atau hal-hal yang masih perlu
+                      diperbaiki agar dapat terus berkembang menjadi pribadi yang lebih baik.</div>
+                  </li>
+                  <li>
+                    <div><b>Potensi Diri</b> Menggali kemampuan dan kelebihan yang dimiliki serta memahami peluang
+                      untuk mengembangkannya dalam berbagai bidang.</div>
+                  </li>
+                  <li>
+                    <div><b>Arah Hidup</b> Menentukan tujuan, harapan, dan langkah yang ingin dicapai sebagai pedoman
+                      dalam menjalani kehidupan ke depannya.</div>
+                  </li>
+                </ol>
+                <p style="font-size:.85rem;color:var(--mute);margin-top:10px;margin-bottom:0">
+                  Melalui Kompas Jiwa, mahasiswa diharapkan dapat lebih memahami dirinya sendiri, mengenali potensi yang
+                  dimiliki, serta mengetahui hal-hal yang perlu dikembangkan untuk menjalani perkuliahan dengan lebih
+                  terarah dan menghadapi tantangan dengan lebih baik.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTOFOLIO -->
+    <section id="portofolio">
+      <div class="wrap">
+        <div class="head rv"><span class="tag y">Portofolio & Prestasi</span>
+          <h2>Karya dan Cerita Kreatif Saya</h2>
+          <p>Pencapaian di dunia film pelajar dan eksplorasi fotografi. Klik foto untuk memperbesar.</p>
+        </div>
+        <div class="pf">
+          <div class="neo po rv" data-img="./assets/images/accfest-2025.jpg" data-t="Best Movie ACCFEST 2025"
+            data-d="Pencapaian Best Movie ACCFEST 2025 menjadi pengalaman berkesan dalam mengeksplorasi ide dan karya audiovisual.">
+            <span class="tp" style="background:var(--teal)"></span>
+            <div class="im"><img src="./assets/images/accfest-2025.jpg" alt="Best Movie ACCFEST 2025" loading="lazy">
+            </div>
+            <div class="bd"><small class="c1">🎬 Film / Kompetisi</small>
+              <h3>Best Movie ACCFEST 2025</h3>
+              <p>Pengalaman perfilman yang menjadi bagian perjalanan kreatif saya.</p>
+            </div>
+          </div>
+          <div class="neo po rv" data-img="./assets/images/ffpj-2024.jpg"
+            data-t="Karya Terbaik 2 Festival Film Pelajar Jogja 2024"
+            data-d="Penghargaan Karya Terbaik 2 pada Festival Film Pelajar Jogja 2024 menjadi pengalaman berharga untuk terus mengembangkan kreativitas.">
+            <span class="tp" style="background:var(--amber)"></span>
+            <div class="im"><img src="./assets/images/ffpj-2024.jpg" alt="Festival Film Pelajar Jogja 2024"
+                loading="lazy"></div>
+            <div class="bd"><small class="c2">🏆 Penghargaan</small>
+              <h3>Karya Terbaik 2 Festival Film Pelajar Jogja 2024</h3>
+              <p>Salah satu pencapaian di dunia film pelajar.</p>
+            </div>
+          </div>
+          <div class="neo po rv" data-img="./assets/images/photography.jpg" data-t="Photography"
+            data-d="Mengikuti kegiatan fotografi di SMA Negeri 3 Singkawang untuk mengeksplorasi kreativitas visual, komposisi, dan bercerita lewat gambar.">
+            <span class="tp" style="background:var(--indigo)"></span>
+            <div class="im"><img src="./assets/images/photography.jpg" alt="Kegiatan fotografi" loading="lazy"></div>
+            <div class="bd"><small class="c4">📸 Pengalaman Kreatif</small>
+              <h3>Photography</h3>
+              <p>Eksplorasi visual saat di SMA Negeri 3 Singkawang.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section class="contact" id="kontak">
+      <svg class="wave" style="top:-1px;height:90px;transform:scaleY(-1)" viewBox="0 0 1440 90"
+        preserveAspectRatio="none">
+        <path fill="#EEF3F8"
+          d="M0 50c70-30 140-30 220-6 80 26 150 22 240-8 90-30 160-26 250 2 90 28 160 24 250-6 90-30 160-26 280 6V90H0z" />
+      </svg>
+      <svg class="sh drift" style="width:190px;top:110px;color:#F4F8FC;opacity:.8;animation-duration:105s">
+        <use href="#cloudp" />
+      </svg>
+      <svg class="sh spin" style="width:80px;bottom:60px;right:4%">
+        <use href="#sun" />
+      </svg>
+      <div class="wrap">
+        <div class="head rv"><span class="tag o">Kontak</span>
+          <h2>Mari Terhubung</h2>
+          <p style="color:var(--navy);font-weight:500">Saya terbuka untuk bertukar ide, belajar bersama, dan
+            mengeksplorasi peluang di bidang teknologi maupun kreativitas.</p>
+        </div>
+        <div class="g3 rv">
+          <a class="neo cc c1" href="https://www.instagram.com/yudhaaprnanda" target="_blank" rel="noopener noreferrer">
+            <div class="brand ig"><svg class="i">
+                <use href="#ig" />
+              </svg></div><small>Instagram</small><b>@yudhaaprnanda</b>
+          </a>
+          <a class="neo cc c2" href="mailto:yudhaprnanda@gmail.com">
+            <div class="brand ml"><svg class="i">
+                <use href="#ml" />
+              </svg></div><small>Email</small><b>yudhaprnanda@gmail.com</b>
+          </a>
+          <a class="neo cc c3" href="https://github.com/yudhaaprnanda" target="_blank" rel="noopener noreferrer">
+            <div class="brand gh"><svg class="i">
+                <use href="#gh" />
+              </svg></div><small>GitHub</small><b>github.com/yudhaaprnanda</b>
+          </a>
+        </div>
+        <div class="cta"><a class="btn a" href="mailto:yudhaprnanda@gmail.com">Kirim Email ✦</a><button class="btn b"
+            id="cp">Salin Email</button></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Yudha Prananda. Dibuat dengan semangat belajar dan kreativitas.</span>
+      <div class="soc">
+        <a href="https://www.instagram.com/yudhaaprnanda" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram"><svg class="i">
+            <use href="#ig" />
+          </svg></a>
+        <a href="https://github.com/yudhaaprnanda" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg
+            class="i">
+            <use href="#gh" />
+          </svg></a>
+        <a href="mailto:yudhaprnanda@gmail.com" aria-label="Email"><svg class="i">
+            <use href="#ml" />
+          </svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- POPUP FOTO -->
+  <div id="modal" role="dialog" aria-modal="true">
+    <div class="box2"><button id="mx" aria-label="Tutup">✕</button><img id="mi" alt="">
+      <div class="t">
+        <h3 id="mtt"></h3>
+        <p id="md"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- PEMUTAR MUSIK -->
+  <div class="mp">
+    <div class="mp-card" id="mpCard">
+      <h4>Lagu Favoritku</h4>
+      <small>HIVI! • Satu-Satunya</small>
+      <div id="mpBody"></div>
+    </div>
+    <div class="mp-row">
+      <button class="mp-btn" id="mpBtn" aria-label="Buka pemutar musik"></button>
+      <span class="mp-lb">♪ Putar lagu</span>
+    </div>
+  </div>
+
+  <button id="up" aria-label="Kembali ke atas">↑</button>
+
+  <script>
+    /* =====================================================
+       PENGATURAN LAGU (Lagu Full: HIVI! • Satu-Satunya)
+       File audio tersimpan lokal dan berputar penuh (4:45)
+       ===================================================== */
+    const SPOTIFY_URL = '';
+    const AUDIO_FILE = './assets/audio/song.mp4';
+    /* ===================================================== */
+
+    const $ = s => document.querySelector(s), $$ = s => document.querySelectorAll(s);
+
+    // tombol kembali ke atas
+    const up = $('#up'), nv = $('#nv');
+    addEventListener('scroll', () => up.classList.toggle('on', scrollY > 500));
+    up.onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+
+    // menu HP
+    $('#burger').onclick = () => nv.classList.toggle('on');
+    $$('nav a').forEach(a => a.onclick = () => nv.classList.remove('on'));
+
+    // tab Partisi 1 / Partisi 2
+    $$('.tabs button').forEach(b => b.onclick = () => {
+      $$('.tabs button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+      $$('.pane').forEach(p => p.classList.toggle('on', p.id === b.dataset.t));
+    });
+
+    // popup foto portofolio
+    const md = $('#modal');
+    $$('.po').forEach(c => c.onclick = () => {
+      $('#mi').src = c.dataset.img; $('#mi').alt = c.dataset.t;
+      $('#mtt').textContent = c.dataset.t; $('#md').textContent = c.dataset.d;
+      md.classList.add('on');
+    });
+    md.onclick = e => { if (e.target === md || e.target.id === 'mx') md.classList.remove('on') };
+    addEventListener('keydown', e => { if (e.key === 'Escape') md.classList.remove('on') });
+
+    // salin email
+    $('#cp').onclick = async e => {
+      const b = e.currentTarget;
+      try { await navigator.clipboard.writeText('yudhaprnanda@gmail.com'); b.textContent = 'Tersalin ✓' }
+      catch { b.textContent = 'Gagal menyalin' }
+      setTimeout(() => b.textContent = 'Salin Email', 1800);
+    };
+
+    // animasi muncul saat scroll + angka statistik
+    const count = el => { const n = +el.dataset.n; let i = 0; const t = setInterval(() => { el.textContent = ++i; if (i >= n) clearInterval(t) }, 180) };
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('in'); const b = e.target.querySelector('[data-n]'); if (b) count(b); io.unobserve(e.target) }
+    }), { threshold: .15 });
+    $$('.rv').forEach(el => io.observe(el));
+
+    // pemutar musik (lagu full sampai habis + loop)
+    const mpBtn = $('#mpBtn'), mpCard = $('#mpCard'), mpBody = $('#mpBody'), mpLb = $('.mp-lb');
+    if (AUDIO_FILE) {
+      mpBody.innerHTML = `
+        <audio id="au" loop controls preload="metadata" style="width:100%;margin-top:6px;outline:none">
+          <source src="${AUDIO_FILE}" type="audio/mp4">
+          <source src="./assets/audio/song.m4a" type="audio/mp4">
+          Browser tidak mendukung pemutar audio HTML5.
+        </audio>
+      `;
+      const au = $('#au');
+      au.onplay = () => {
+        mpBtn.classList.add('on');
+        if (mpLb) mpLb.textContent = '♫ Sedang memutar...';
+      };
+      au.onpause = () => {
+        mpBtn.classList.remove('on');
+        if (mpLb) mpLb.textContent = '♪ Putar lagu';
+      };
+      au.onended = () => {
+        au.currentTime = 0;
+        au.play();
+      };
+    } else {
+      const m = SPOTIFY_URL.match(/track\/([A-Za-z0-9]+)/);
+      mpBody.innerHTML = m
+        ? '<iframe src="https://open.spotify.com/embed/track/' + m[1] + '?theme=0" width="100%" height="152" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" style="border-radius:12px"></iframe>'
+        : '<p class="mp-note">Tempel link lagu pada kode.</p>';
+    }
+    mpBtn.onclick = () => {
+      const isOpen = mpCard.classList.toggle('open');
+      const au = $('#au');
+      if (au && isOpen && au.paused) {
+        au.play().catch(() => { });
+      }
+    };
+  </script>
+</body>
+
+</html>
